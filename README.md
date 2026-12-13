@@ -35,6 +35,7 @@
 | [0739-daily-temperatures](https://github.com/AmritAsAlways/Leetcode/tree/master/0739-daily-temperatures) |
 | [0772-construct-quad-tree](https://github.com/AmritAsAlways/Leetcode/tree/master/0772-construct-quad-tree) |
 | [0864-image-overlap](https://github.com/AmritAsAlways/Leetcode/tree/master/0864-image-overlap) |
+| [0878-shifting-letters](https://github.com/AmritAsAlways/Leetcode/tree/master/0878-shifting-letters) |
 | [0907-koko-eating-bananas](https://github.com/AmritAsAlways/Leetcode/tree/master/0907-koko-eating-bananas) |
 | [1032-satisfiability-of-equality-equations](https://github.com/AmritAsAlways/Leetcode/tree/master/1032-satisfiability-of-equality-equations) |
 | [1036-rotting-oranges](https://github.com/AmritAsAlways/Leetcode/tree/master/1036-rotting-oranges) |
@@ -320,6 +321,7 @@
 | [0238-product-of-array-except-self](https://github.com/AmritAsAlways/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/AmritAsAlways/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/AmritAsAlways/Leetcode/tree/master/0724-find-pivot-index) |
+| [0878-shifting-letters](https://github.com/AmritAsAlways/Leetcode/tree/master/0878-shifting-letters) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/AmritAsAlways/Leetcode/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1833-find-the-highest-altitude](https://github.com/AmritAsAlways/Leetcode/tree/master/1833-find-the-highest-altitude) |
 | [4284-smallest-stable-index-i](https://github.com/AmritAsAlways/Leetcode/tree/master/4284-smallest-stable-index-i) |
@@ -345,6 +347,7 @@
 | [0692-top-k-frequent-words](https://github.com/AmritAsAlways/Leetcode/tree/master/0692-top-k-frequent-words) |
 | [0778-reorganize-string](https://github.com/AmritAsAlways/Leetcode/tree/master/0778-reorganize-string) |
 | [0807-custom-sort-string](https://github.com/AmritAsAlways/Leetcode/tree/master/0807-custom-sort-string) |
+| [0878-shifting-letters](https://github.com/AmritAsAlways/Leetcode/tree/master/0878-shifting-letters) |
 | [0886-score-of-parentheses](https://github.com/AmritAsAlways/Leetcode/tree/master/0886-score-of-parentheses) |
 | [0889-buddy-strings](https://github.com/AmritAsAlways/Leetcode/tree/master/0889-buddy-strings) |
 | [1032-satisfiability-of-equality-equations](https://github.com/AmritAsAlways/Leetcode/tree/master/1032-satisfiability-of-equality-equations) |
