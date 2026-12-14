@@ -1,1 +1,2 @@
-select v.customer_id , count(*) as count_no_trans from visits as v left join transactions as t on t.visit_id=v.visit_id where t.transaction_id is null group by v.customer_id 
+with temp as (select visit_id from Visits where visit_id not in (select visit_id from Transactions)),temp1 as (select v.customer_id from Visits as v join temp as t on t.visit_id=v.visit_id)
+select customer_id , count(customer_id) as count_no_trans from temp1 group by customer_id
