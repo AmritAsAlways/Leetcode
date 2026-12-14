@@ -1,1 +1,1 @@
-select u.unique_id , e.name from employees as e left join employeeUNI as u on e.id=u.id
+select unique_id , name from employees as e left join employeeuni as eu on eu.id=e.id 
