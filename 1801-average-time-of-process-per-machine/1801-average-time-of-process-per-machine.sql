@@ -1,1 +1,2 @@
-select a.machine_id , round(avg(a.timestamp-b.timestamp),3) as processing_time from activity as a join activity as b on a.machine_id=b.machine_id and a.process_id=b.process_id and a.activity_type='end' and b.activity_type='start' group by a.machine_id
+with temp as (select a.machine_id , round((a.timestamp-b.timestamp),3) as totaltime from activity as a join activity as b on a.machine_id=b.machine_id and a.process_id=b.process_id and a.activity_type='end' and b.activity_type='start')
+select machine_id , round(sum(totaltime)/count(machine_id),3) as processing_time from temp group by machine_id
