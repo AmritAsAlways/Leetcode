@@ -1,1 +1,1 @@
-select w.id from weather as w join weather as w1 on datediff(w.recordDate,w1.recordDate)=1 and w.temperature>w1.temperature
+select w1.id from weather as w1 join weather as w2 on datediff(w1.recordDate,w2.recordDate)=1 and w1.temperature>w2.temperature
