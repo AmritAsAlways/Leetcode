@@ -62,6 +62,7 @@
 | [3799-unique-3-digit-even-numbers](https://github.com/AmritAsAlways/Leetcode/tree/master/3799-unique-3-digit-even-numbers) |
 | [3831-find-x-value-of-array-i](https://github.com/AmritAsAlways/Leetcode/tree/master/3831-find-x-value-of-array-i) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/AmritAsAlways/Leetcode/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AmritAsAlways/Leetcode/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/AmritAsAlways/Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4256-construct-uniform-parity-array-i](https://github.com/AmritAsAlways/Leetcode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/AmritAsAlways/Leetcode/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -246,6 +247,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AmritAsAlways/Leetcode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/AmritAsAlways/Leetcode/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3831-find-x-value-of-array-i](https://github.com/AmritAsAlways/Leetcode/tree/master/3831-find-x-value-of-array-i) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AmritAsAlways/Leetcode/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Tree
 |  |
 | ------- |
