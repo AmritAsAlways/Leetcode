@@ -197,6 +197,7 @@
 | [4248-count-commas-in-range-ii](https://github.com/AmritAsAlways/Leetcode/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/AmritAsAlways/Leetcode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/AmritAsAlways/Leetcode/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/AmritAsAlways/Leetcode/tree/master/4275-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -384,6 +385,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AmritAsAlways/Leetcode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3811-reverse-degree-of-a-string](https://github.com/AmritAsAlways/Leetcode/tree/master/3811-reverse-degree-of-a-string) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AmritAsAlways/Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4275-traffic-signal-color](https://github.com/AmritAsAlways/Leetcode/tree/master/4275-traffic-signal-color) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -533,6 +535,7 @@
 | [2470-removing-stars-from-a-string](https://github.com/AmritAsAlways/Leetcode/tree/master/2470-removing-stars-from-a-string) |
 | [2553-total-cost-to-hire-k-workers](https://github.com/AmritAsAlways/Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
 | [3811-reverse-degree-of-a-string](https://github.com/AmritAsAlways/Leetcode/tree/master/3811-reverse-degree-of-a-string) |
+| [4275-traffic-signal-color](https://github.com/AmritAsAlways/Leetcode/tree/master/4275-traffic-signal-color) |
 ## Interactive
 |  |
 | ------- |
